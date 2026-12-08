@@ -6,7 +6,7 @@
 
 ## 2. Nome da equipe
 
-**A definir**
+**VISAOBI**
 
 ---
 
@@ -17,7 +17,7 @@
 | Pedro de Melo Albuquerque | 1608588 | Análise de dados, definição dos indicadores e desenvolvimento do dashboard |
 | Valdeck Gomes do Carmo | 1306463 | Levantamento de requisitos e apoio na organização e tratamento dos dados |
 | Pedro Victor Teixeira Bruno Lacerda | 1712849 | Desenvolvimento da interface e apoio na implementação da solução |
-| Matheus José dos Santos Silva | 1597670 | Testes, documentação e apoio na validação das funcionalidades |
+| Matheus José dos Santos Silva | 1597670 | |Breno Alexandrino| Testes, documentação e apoio na validação das funcionalidades |
 
 > As responsabilidades poderão ser ajustadas ao longo do desenvolvimento de acordo com as necessidades do projeto.
 
